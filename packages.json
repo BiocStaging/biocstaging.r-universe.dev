@@ -200,10 +200,6 @@
     "url": "https://github.com/BiocStaging/loopQTL"
   },
   {
-    "package": "hcocena",
-    "url": "https://github.com/BiocStaging/hcocena"
-  },
-  {
     "package": "postexportKinetics",
     "url": "https://github.com/BiocStaging/postexportKinetics"
   },
