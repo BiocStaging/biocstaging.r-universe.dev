@@ -12,10 +12,6 @@
     "url": "https://github.com/BiocStaging/GO.ddb"
   },
   {
-    "package": "PlantTxDbHub",
-    "url": "https://github.com/BiocStaging/PlantTxDbHub"
-  },
-  {
     "package": "epiwraps",
     "url": "https://github.com/BiocStaging/epiwraps"
   },
@@ -124,10 +120,6 @@
     "url": "https://github.com/BiocStaging/remart"
   },
   {
-    "package": "DEP",
-    "url": "https://github.com/BiocStaging/DEP"
-  },
-  {
     "package": "SpaMTPdb",
     "url": "https://github.com/BiocStaging/SpaMTPdb"
   },
@@ -146,10 +138,6 @@
   {
     "package": "TweedSpot",
     "url": "https://github.com/BiocStaging/TweedSpot"
-  },
-  {
-    "package": "saintexpress",
-    "url": "https://github.com/BiocStaging/saintexpress"
   },
   {
     "package": "cpgdirectionData",
@@ -186,10 +174,6 @@
   {
     "package": "tewas",
     "url": "https://github.com/BiocStaging/tewas"
-  },
-  {
-    "package": "paweh",
-    "url": "https://github.com/BiocStaging/paweh"
   },
   {
     "package": "cascadeR",
@@ -290,10 +274,6 @@
   {
     "package": "spliceTerrain",
     "url": "https://github.com/BiocStaging/spliceTerrain"
-  },
-  {
-    "package": "thanatome",
-    "url": "https://github.com/BiocStaging/thanatome"
   },
   {
     "package": "bgnormR",
