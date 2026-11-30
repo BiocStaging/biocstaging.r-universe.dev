@@ -390,5 +390,9 @@
   {
     "package": "RscDRS",
     "url": "https://github.com/BiocStaging/RscDRS"
+  },
+  {
+    "package": "DrugScreenExplorer",
+    "url": "https://github.com/BiocStaging/DrugScreenExplorer"
   }
 ]
