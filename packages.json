@@ -228,10 +228,6 @@
     "url": "https://github.com/BiocStaging/MultiOmicsCancer"
   },
   {
-    "package": "conformeR",
-    "url": "https://github.com/BiocStaging/conformeR"
-  },
-  {
     "package": "SegStability",
     "url": "https://github.com/BiocStaging/SegStability"
   },
