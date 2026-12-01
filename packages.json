@@ -180,10 +180,6 @@
     "url": "https://github.com/BiocStaging/cascadeR"
   },
   {
-    "package": "loopQTL",
-    "url": "https://github.com/BiocStaging/loopQTL"
-  },
-  {
     "package": "postexportKinetics",
     "url": "https://github.com/BiocStaging/postexportKinetics"
   },
