@@ -128,10 +128,6 @@
     "url": "https://github.com/BiocStaging/SpaMTP"
   },
   {
-    "package": "spatialLagGLM",
-    "url": "https://github.com/BiocStaging/spatialLagGLM"
-  },
-  {
     "package": "dmsa",
     "url": "https://github.com/BiocStaging/dmsa"
   },
