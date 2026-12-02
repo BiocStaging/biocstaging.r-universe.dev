@@ -358,5 +358,9 @@
   {
     "package": "DrugScreenExplorer",
     "url": "https://github.com/BiocStaging/DrugScreenExplorer"
+  },
+  {
+    "package": "omicidxr",
+    "url": "https://github.com/BiocStaging/omicidxr"
   }
 ]
