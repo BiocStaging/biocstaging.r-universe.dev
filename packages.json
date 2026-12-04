@@ -362,5 +362,9 @@
   {
     "package": "omicidxr",
     "url": "https://github.com/BiocStaging/omicidxr"
+  },
+  {
+    "package": "cytoGateR",
+    "url": "https://github.com/BiocStaging/cytoGateR"
   }
 ]
