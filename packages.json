@@ -48,10 +48,6 @@
     "url": "https://github.com/BiocStaging/scMAGeCK"
   },
   {
-    "package": "cellpaintr",
-    "url": "https://github.com/BiocStaging/cellpaintr"
-  },
-  {
     "package": "OmicsLake",
     "url": "https://github.com/BiocStaging/OmicsLake"
   },
