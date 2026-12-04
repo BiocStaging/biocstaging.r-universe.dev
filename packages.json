@@ -180,10 +180,6 @@
     "url": "https://github.com/BiocStaging/pdactrace"
   },
   {
-    "package": "Tweedieverse",
-    "url": "https://github.com/BiocStaging/Tweedieverse"
-  },
-  {
     "package": "OmicsChrono",
     "url": "https://github.com/BiocStaging/OmicsChrono"
   },
