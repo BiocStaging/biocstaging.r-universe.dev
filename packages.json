@@ -304,10 +304,6 @@
     "url": "https://github.com/BiocStaging/scSimEvalStudio"
   },
   {
-    "package": "MicroBioMeta",
-    "url": "https://github.com/BiocStaging/MicroBioMeta"
-  },
-  {
     "package": "homerViz",
     "url": "https://github.com/BiocStaging/homerViz"
   },
