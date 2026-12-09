@@ -354,5 +354,9 @@
   {
     "package": "cytoGateR",
     "url": "https://github.com/BiocStaging/cytoGateR"
+  },
+  {
+    "package": "ScIGMA",
+    "url": "https://github.com/BiocStaging/ScIGMA"
   }
 ]
