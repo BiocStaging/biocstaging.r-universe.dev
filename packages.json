@@ -366,5 +366,9 @@
   {
     "package": "fourCprimeR",
     "url": "https://github.com/BiocStaging/fourCprimeR"
+  },
+  {
+    "package": "embedome",
+    "url": "https://github.com/BiocStaging/embedome"
   }
 ]
