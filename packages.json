@@ -370,5 +370,9 @@
   {
     "package": "embedome",
     "url": "https://github.com/BiocStaging/embedome"
+  },
+  {
+    "package": "SNPSimulatoR",
+    "url": "https://github.com/BiocStaging/SNPSimulatoR"
   }
 ]
