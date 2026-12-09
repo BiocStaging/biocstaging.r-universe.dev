@@ -362,5 +362,9 @@
   {
     "package": "spaSim3D",
     "url": "https://github.com/BiocStaging/spaSim3D"
+  },
+  {
+    "package": "fourCprimeR",
+    "url": "https://github.com/BiocStaging/fourCprimeR"
   }
 ]
