@@ -124,10 +124,6 @@
     "url": "https://github.com/BiocStaging/dmsa"
   },
   {
-    "package": "TweedSpot",
-    "url": "https://github.com/BiocStaging/TweedSpot"
-  },
-  {
     "package": "cpgdirectionData",
     "url": "https://github.com/BiocStaging/cpgdirectionData"
   },
