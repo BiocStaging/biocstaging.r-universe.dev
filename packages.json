@@ -260,10 +260,6 @@
     "url": "https://github.com/BiocStaging/exploreDE"
   },
   {
-    "package": "SACAT",
-    "url": "https://github.com/BiocStaging/SACAT"
-  },
-  {
     "package": "GOxploreR",
     "url": "https://github.com/BiocStaging/GOxploreR"
   },
