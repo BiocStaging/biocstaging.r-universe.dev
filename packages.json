@@ -350,5 +350,9 @@
   {
     "package": "glyexp",
     "url": "https://github.com/BiocStaging/glyexp"
+  },
+  {
+    "package": "RNAmel",
+    "url": "https://github.com/BiocStaging/RNAmel"
   }
 ]
