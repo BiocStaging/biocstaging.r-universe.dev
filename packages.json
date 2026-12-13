@@ -346,5 +346,9 @@
   {
     "package": "SNPSimulatoR",
     "url": "https://github.com/BiocStaging/SNPSimulatoR"
+  },
+  {
+    "package": "glyexp",
+    "url": "https://github.com/BiocStaging/glyexp"
   }
 ]
