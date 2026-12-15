@@ -354,5 +354,9 @@
   {
     "package": "RNAmel",
     "url": "https://github.com/BiocStaging/RNAmel"
+  },
+  {
+    "package": "JumbleCNV",
+    "url": "https://github.com/BiocStaging/JumbleCNV"
   }
 ]
