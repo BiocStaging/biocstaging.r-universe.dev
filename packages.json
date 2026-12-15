@@ -156,10 +156,6 @@
     "url": "https://github.com/BiocStaging/tewas"
   },
   {
-    "package": "cascadeR",
-    "url": "https://github.com/BiocStaging/cascadeR"
-  },
-  {
     "package": "postexportKinetics",
     "url": "https://github.com/BiocStaging/postexportKinetics"
   },
