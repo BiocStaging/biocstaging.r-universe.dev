@@ -354,5 +354,9 @@
   {
     "package": "JumbleCNV",
     "url": "https://github.com/BiocStaging/JumbleCNV"
+  },
+  {
+    "package": "huGSVspliceR",
+    "url": "https://github.com/BiocStaging/huGSVspliceR"
   }
 ]
