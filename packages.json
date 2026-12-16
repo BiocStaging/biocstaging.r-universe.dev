@@ -116,10 +116,6 @@
     "url": "https://github.com/BiocStaging/remart"
   },
   {
-    "package": "SpaMTPdb",
-    "url": "https://github.com/BiocStaging/SpaMTPdb"
-  },
-  {
     "package": "dmsa",
     "url": "https://github.com/BiocStaging/dmsa"
   },
